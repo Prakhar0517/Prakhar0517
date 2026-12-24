@@ -48,7 +48,8 @@ It runs against my own Azure lab today. The code isn't public yet.
 | **Azure** | Virtual Desktop, Compute Gallery, Entra ID, Key Vault, FSLogix, Azure Monitor |
 | **Automation** | Terraform, Packer, Ansible, Azure DevOps Pipelines, PowerShell |
 | **Agents** | Python, Claude, MCP, scenario testing, human approval steps |
-| **Certified** | AZ-140 Virtual Desktop, AZ-400 DevOps, AZ-700 Networking, AZ-900 Fundamentals, AWS |
+| **Certified** | Azure Virtual Desktop Specialty (AZ-140), Azure Network Engineer Associate (AZ-700), Azure Fundamentals (AZ-900) |
+| **Training** | Microsoft DevOps Solutions (AZ-400 learning path), Introduction to Linux (Linux Foundation LFS101), AWS Solutions Architect course |
 
 ## Say hello
 
