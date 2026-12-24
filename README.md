@@ -38,18 +38,20 @@ It runs against my own Azure lab today. The code isn't public yet.
 
 **[avd-lab-azure](https://github.com/Prakhar0517/avd-lab-azure)** turns a merged pull request into a finished Windows 11 image, then rolls it out to Azure Virtual Desktop.
 
+<a href="https://github.com/Prakhar0517/avd-lab-azure"><img src="./assets/avd-pipeline.svg" width="100%" alt="Pull request, approval, build, gallery, then desktops"></a>
+
 - About 19 minutes from merge to a finished image
 - Signs in to Azure with managed and federated identities, not stored cloud passwords
 - Rolling back is a one-line change
 - Every pull request is scanned for leaked secrets and insecure settings
 
-| | |
-|---|---|
-| **Azure** | Virtual Desktop, Compute Gallery, Entra ID, Key Vault, FSLogix, Azure Monitor |
-| **Automation** | Terraform, Packer, Ansible, Azure DevOps Pipelines, PowerShell |
-| **Agents** | Python, Claude, MCP, scenario testing, human approval steps |
-| **Certified** | Azure Virtual Desktop Specialty (AZ-140), Azure Network Engineer Associate (AZ-700), Azure Fundamentals (AZ-900) |
-| **Training** | Microsoft DevOps Solutions (AZ-400 learning path), Introduction to Linux (Linux Foundation LFS101), AWS Solutions Architect course |
+<table>
+<tr><td><b>Azure</b></td><td>Virtual Desktop, Compute Gallery, Entra ID, Key Vault, FSLogix, Azure Monitor</td></tr>
+<tr><td><b>Automation</b></td><td>Terraform, Packer, Ansible, Azure DevOps Pipelines, PowerShell</td></tr>
+<tr><td><b>Agents</b></td><td>Python, Claude, MCP, scenario testing, human approval steps</td></tr>
+<tr><td><b>Certified</b></td><td>Azure Virtual Desktop Specialty (AZ-140), Azure Network Engineer Associate (AZ-700), Azure Fundamentals (AZ-900)</td></tr>
+<tr><td><b>Training</b></td><td>Microsoft DevOps Solutions (AZ-400 learning path), Introduction to Linux (Linux Foundation LFS101), AWS Solutions Architect course</td></tr>
+</table>
 
 ## Say hello
 
