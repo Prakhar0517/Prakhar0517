@@ -55,4 +55,4 @@ It runs against my own Azure lab today. The code isn't public yet.
 
 ## Say hello
 
-If you ran one of the games and your agents did something strange, I want to hear about it: [prakhar0517@gmail.com](mailto:prakhar0517@gmail.com)
+If you ran one of the games and your agents did something strange, I want to hear about it. Find me on [LinkedIn](https://www.linkedin.com/in/prakhar-sharma-098284174/) or write to [prakhar0517@gmail.com](mailto:prakhar0517@gmail.com).
